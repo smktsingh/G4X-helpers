@@ -176,7 +176,8 @@ def write_channel_stack(
         scaler=scaler,
         axes=axes,
         storage_options=storage_options,
-        metadata={'omero': omero},
+        # metadata={'omero': omero},
+        omero = omero,
     )
 
 
